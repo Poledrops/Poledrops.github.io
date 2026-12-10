@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "description": "Official website of the Poledrops game studio — a bilingual (TR/EN), mobile-first React site showcasing the studio's games.",
-  "homepage": "https://poledrops.github.io/oyunlarsitesi/",
+  "homepage": "https://poledrops.github.io/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Poledrops/oyunlarsitesi.git"
+    "url": "git+https://github.com/Poledrops/Poledrops.github.io.git"
   },
   "license": "UNLICENSED",
   "type": "module",

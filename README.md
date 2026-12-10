@@ -6,12 +6,12 @@
 
 **A cinematic, mobile-first, bilingual (TR / EN) website for an independent game studio — built with React and Vite.**
 
-[![Live site](https://img.shields.io/badge/live-poledrops.github.io%2Foyunlarsitesi-ffffff?style=flat-square&labelColor=000000)](https://poledrops.github.io/oyunlarsitesi/)
-[![Deploy to GitHub Pages](https://github.com/Poledrops/oyunlarsitesi/actions/workflows/deploy.yml/badge.svg)](https://github.com/Poledrops/oyunlarsitesi/actions/workflows/deploy.yml)
+[![Live site](https://img.shields.io/badge/live-poledrops.github.io-ffffff?style=flat-square&labelColor=000000)](https://poledrops.github.io/)
+[![Deploy to GitHub Pages](https://github.com/Poledrops/Poledrops.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/Poledrops/Poledrops.github.io/actions/workflows/deploy.yml)
 ![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&labelColor=000000&logo=react&logoColor=61dafb)
 ![Vite](https://img.shields.io/badge/Vite-8-a78bfa?style=flat-square&labelColor=000000&logo=vite&logoColor=a78bfa)
 
-**[→ Visit the live website](https://poledrops.github.io/oyunlarsitesi/)**
+**[→ Visit the live website](https://poledrops.github.io/)**
 
 </div>
 
@@ -116,8 +116,8 @@ There are no runtime dependencies beyond React and React DOM.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Poledrops/oyunlarsitesi.git
-cd oyunlarsitesi
+git clone https://github.com/Poledrops/Poledrops.github.io.git
+cd Poledrops.github.io
 
 # 2. Install dependencies
 npm install
@@ -183,7 +183,7 @@ Every text field is a `{ tr: '…', en: '…' }` pair, so both languages stay in
 The site is published to **GitHub Pages** by [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml):
 every push to `main` installs dependencies with `npm ci`, builds the site and deploys the `dist/` folder.
 
-Live URL: **https://poledrops.github.io/oyunlarsitesi/**
+Live URL: **https://poledrops.github.io/**
 
 Because `vite.config.js` uses `base: './'`, the build also works from any other host or sub-path:
 
@@ -207,7 +207,7 @@ All three games are by Poledrops and are currently marked as **coming soon** on 
 | Tester | Muhammet Sefa Tayfur |
 
 Developed and maintained by **Poledrops** — [github.com/Poledrops](https://github.com/Poledrops).
-Questions, collaborations and press enquiries: see the *Contact* section of the [live website](https://poledrops.github.io/oyunlarsitesi/#contact).
+Questions, collaborations and press enquiries: see the *Contact* section of the [live website](https://poledrops.github.io/#contact).
 
 ## License
 
